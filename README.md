@@ -1,2 +1,2 @@
-# Parcel Loft
-Downloads and updates for Parcel Loft (formerly Order Desk).
+# Order Perch
+Downloads and updates for Order Perch (formerly Parcel Loft and Order Desk).
